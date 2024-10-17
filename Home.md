@@ -1,4 +1,4 @@
-# Table of contents
+# Table of Contents
 1. First [Paragraph](#Heading-1)
 2. Second [Paragraph](#Heading-2)
 
