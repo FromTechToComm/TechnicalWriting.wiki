@@ -8,7 +8,7 @@
 
 You can use template files to avoid repetitive layout setups. It is enough to create a document with its structure once. Every time you need to use the same structure, you can copy the existing template. This approach saves time and helps avoid mistakes.
 
-## The Steps
+## Steps
 
 The following steps show how to create a template file using Google Docs on your desktop Chrome browser:
 
