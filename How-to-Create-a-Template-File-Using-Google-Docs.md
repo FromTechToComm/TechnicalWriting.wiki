@@ -1,5 +1,3 @@
-# How to Create a Template File Using Google Docs
-
 ## Overview
 
 > _**It is not possible to create template files in the free version of Google Docs. This article will explain how to create a regular Google Docs and use it as a template.**_
