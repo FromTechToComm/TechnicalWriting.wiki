@@ -105,6 +105,8 @@ Inform all the teams involved about the enhancements that AI-driven testing brin
 
 Scale your testing infrastructure to meet the needs of your internal processes. Continuously monitor the performance of the CI/CD pipeline and adjust the configurations as needed. 
 
+![](https://github.com/FromTechToComm/Images/blob/main/QA3.png)
+
 # Best Practices for Optimizing AI-Driven Continuous Testing 
 
 To maximize the effectiveness and efficiency of your testing strategy, it is best to utilize the full potential of AI tools through some best practices in the industry. 
