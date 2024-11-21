@@ -1,4 +1,4 @@
-# How to connect Shazam to Spotify
+## Overview
 
 To search for music through Shazam and be able to save the songs to your Spotify Library, you need to connect the two apps. This section will show you how to connect Shazam to Spotify. (Now your Shazam app will be able to communicate with Spotify when you search for music and wish to save songs to your Spotify Library.)
 
