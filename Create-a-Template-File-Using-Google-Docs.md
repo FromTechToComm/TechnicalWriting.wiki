@@ -1,6 +1,6 @@
 ## Overview
 
-> _**It is not possible to create template files in the free version of Google Docs. This article will explain how to create a regular Google Docs and use it as a template.**_
+> _**You must be on a paid plan on Google Docs to create template files. You cannot create template files using the free version. This article will explain creating and using regular Google Docs as a template.**_
 
 > _**Prerequisites:** You should have a Google account to access Google Drive._
 
