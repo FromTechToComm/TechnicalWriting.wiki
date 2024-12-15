@@ -22,7 +22,6 @@ This guide showcases the process of creating a technical documentation portfolio
 
 ### 1. Install and Configure Postman
 
-**Steps:**
 1. Go to the [Postman Official Website](https://www.postman.com/downloads/).
 2. Download the appropriate version for your operating system (e.g., Windows, macOS, Linux).
 3. Install Postman by following the on-screen instructions.
@@ -31,8 +30,7 @@ This guide showcases the process of creating a technical documentation portfolio
 
 ### 2. Create a Stripe Account
 
-**Steps:**
-1. Visit the [Stripe Official Website](https://stripe.com/).
+1. Visit the [Stripe Official Website](https://dashboard.stripe.com/register).
 2. Click on **Sign Up** and complete the registration form with your details.
 3. Once registered, log in to your Stripe dashboard.
 4. Navigate to **Developers > API Keys** in the dashboard menu.
@@ -41,7 +39,6 @@ This guide showcases the process of creating a technical documentation portfolio
 
 ### 3. Configure API Keys in Postman
 
-**Steps:**
 1. Open Postman and navigate to the **Environments** tab.
 2. Click on **Create Environment** and name it (e.g., "Stripe API Environment").
 3. Add a new variable:
@@ -53,7 +50,6 @@ This guide showcases the process of creating a technical documentation portfolio
 
 ### 4. Fork the Stripe API Collection
 
-**Steps:**
 1. In Postman, type "StripeDev" in the search bar.
 2. Select the official Stripe API collection from the results.
 3. Click the **Fork** button to create a copy of the collection in your workspace.
