@@ -16,7 +16,7 @@ This guide shows the steps necessary for creating a technical documentation port
 
 3. **Stripe Account**
    - Required to access and interact with the Stripe API.
-   - Sign up at [Stripe Official Website](https://stripe.com/).
+   - Sign up at [Stripe Official Website](https://dashboard.stripe.com/register).
 
 ## Setting Up Your Environment
 
