@@ -62,7 +62,7 @@ This guide showcases the process of creating a technical documentation portfolio
 
 ### Documenting the Stripe API
 
-#### 1. Overview
+#### 1. Introduction
 The Stripe API is a RESTful API used for managing financial transactions. This documentation provides examples for integrating Stripe API features into your application.
 
 #### 2. Authentication
