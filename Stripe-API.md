@@ -25,7 +25,7 @@ This guide shows the steps necessary for creating a technical documentation port
 - Sign in or register for a Postman account.
 
 ### 2. Create a Stripe Account
-- Sign up at [Stripe](https://stripe.com/).
+- Sign up at [Stripe](https://dashboard.stripe.com/register).
 - Log in to your Stripe dashboard.
 - Navigate to **Developers > API Keys** to retrieve your API keys.
 
