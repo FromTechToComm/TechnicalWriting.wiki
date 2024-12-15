@@ -144,7 +144,6 @@ A successful request returns HTTP 200 with the balance details:
 
 ### 6. Creating Documentation in GitHub Wiki
 
-**Steps:**
 1. Log in to your GitHub account.
 2. Create a new repository for your API documentation.
 3. Navigate to the **Wiki** tab in the repository.
@@ -163,4 +162,4 @@ A successful request returns HTTP 200 with the balance details:
 3. Share the link to your GitHub repository for review.
 
 ## Conclusion
-This guide demonstrates how to document a RESTful API like Stripe using Postman and GitHub. Follow these detailed steps to create comprehensive and developer-friendly documentation.
+This guide demonstrates how to document a RESTful API like Stripe using Postman and GitHub.
