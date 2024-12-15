@@ -1,7 +1,7 @@
-# Setting Up a Portfolio for Documenting Stripe API
+# Sample Stripe API Documentation
 
 ## Introduction
-This guide walks you through the process of creating a technical documentation portfolio for the Stripe API using tools like GitHub, Postman, and Stripe. The focus is on documenting API functionalities in a structured manner.
+This guide shows the steps necessary for creating a technical documentation portfolio for the Stripe API using tools like GitHub, Postman, and Stripe. The focus is on documenting API functionalities in a structured manner.
 
 ## Tools Required
 
